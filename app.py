@@ -1,4 +1,4 @@
-from flask import Flask, render_html, render_template, request, jsonify
+from flask import Flask, render_template, request, jsonify
 import requests
 from bs4 import BeautifulSoup
 from urllib.parse import urljoin, urlparse
